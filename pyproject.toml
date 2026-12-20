@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Count lines of code and number of script files in a project."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = { text = "RealBibus Source-Available License 1.0" }
 keywords = ["loc", "lines-of-code", "cli", "statistics"]
 
 [project.scripts]
